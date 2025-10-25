@@ -1,0 +1,30 @@
+use bakkal1
+go
+insert into urunler(urun_id, urun_adi, kategori_id, firma_id, alis_fiyat, satis_fiyat)
+values
+(1,'yumurta', 2, 3, '2500', '3000');
+select*from urunler;
+insert into siparis_detey(siparis_id, urun_id, adet)
+values
+(1, 1, 45);
+select*from siparis_detay;
+
+insert into siparisler(siparis_id, tarih, musteri_id)
+values
+(1, '2025-06-06', 2);
+select*from siparisler;
+
+insert into musteriler(musteri_id, musteri_adi, musteri_soyad, el_tel, is_tel, adress)
+values
+(2,'hasan', 'vehbioglu', 12345, 678910, 'Avcilar');
+select*from musteriler
+
+insert into kategori(kategori_id, kategori_adi, kdv_orani)
+values
+(1, 'mal_stoklari', '70');
+select*from kategori
+
+insert into firmalar(firma_id, firma_adi, telefon, adress)
+values
+(3,'acelya', 87654, 'istanbul');
+select*from firmalar

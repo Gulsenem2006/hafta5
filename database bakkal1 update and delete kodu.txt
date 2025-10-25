@@ -1,0 +1,8 @@
+UPDATE musteriler
+SET musteri_adi='ayse' 
+WHERE musteri_id=2;
+
+select*from musteriler
+
+DELETE FROM musteriler WHERE musteri_id=2;
+select*from musteriler
